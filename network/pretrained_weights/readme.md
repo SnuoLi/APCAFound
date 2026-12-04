@@ -1,0 +1,1 @@
+Note: put the MedSAM2_CTLesion model checkpoint in this folder.
